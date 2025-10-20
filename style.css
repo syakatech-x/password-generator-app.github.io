@@ -1,0 +1,124 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: Sans-Serif, arial;
+    box-sizing: border-box;
+}
+.container {
+    width: 100%;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    height: 100vh;
+    color: #fff;
+    background: linear-gradient(#1b3eff, #000e5a);
+}
+
+/* DESKTOP / LAPTOP */
+@media screen and (min-width: 768px) {
+    .generator-password-app {
+        width: 500px;
+        margin: 75px;
+    }
+    .generator-password-app h1 {
+        display: flex;
+        flex-direction: column;
+        font-size: 40px;
+    }
+    .generator-password-app h1 span {
+        color: #00bf53;
+    }
+    #generator-password {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: #fff;
+        padding: 20px 0 20px 25px;
+        margin: 20px 0;
+        border-radius: 6px;
+        box-shadow: 1px 1px 3px 1px rgba(0, 0, 0, 0.3);
+    }
+    #generator-password input {
+        outline: 0;
+        border: 0;
+        font-size: 27px;
+    }
+    #generator-password img {
+        width: 45px;
+    }
+    .generator-password-app #generate-button {
+        text-align: center;
+        font-size: 27px;
+        border: 0;
+        outline: 0;
+        margin: 10px 0;
+        padding: 6px 14px 6px 12px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: 600;
+        background: linear-gradient(135deg, #00c356, #00e465);
+        border-radius: 5px;
+        box-shadow: 1px 1px 4px 1px rgba(0, 0, 0, 0.3);
+        user-select: none;
+        transition: all 0.3s ease;
+    }
+    .generator-password-app #generate-button:hover:active {
+        background: linear-gradient(135deg, #00863b, #00b550);
+        box-shadow: 1px 1px 4px 1px rgba(25, 25, 25, 0.3);
+    }
+}
+
+/* MOBILE */
+@media screen and (max-width: 360px) {
+    .generator-password-app {
+        width: 90%;
+        margin: 75px auto;
+    }
+    .generator-password-app h1 {
+        display: flex;
+        flex-direction: column;
+        font-size: 25px;
+    }
+    .generator-password-app h1 span {
+        color: #00bf53;
+    }
+    #generator-password {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: #fff;
+        padding: 15px 0 15px 20px;
+        margin: 10px 0;
+        border-radius: 4px;
+        box-shadow: 1px 1px 3px 1px rgba(0, 0, 0, 0.3);
+    }
+    #generator-password input {
+        outline: 0;
+        border: 0;
+        font-size: 18px;
+    }
+    #generator-password img {
+        width: 32px;
+    }
+    .generator-password-app #generate-button {
+        text-align: center;
+        font-size: 17px;
+        border: 0;
+        outline: 0;
+        margin: 10px 0;
+        padding: 4px 6px 4px 4px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: 600;
+        background: linear-gradient(135deg, #00c356, #00e465);
+        border-radius: 5px;
+        box-shadow: 1px 1px 4px 1px rgba(0, 0, 0, 0.3);
+        user-select: none;
+        transition: all 0.3s ease;
+    }
+    .generator-password-app #generate-button:hover:active {
+        background: linear-gradient(135deg, #00863b, #00b550);
+        box-shadow: 1px 1px 4px 1px rgba(25, 25, 25, 0.3);
+    }
+}
